@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T03:44:12.680577+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:13:43.139897+00:00",
   "quotes": {
     "tw": {
       "date": "2026-11-27",
@@ -35,8 +35,8 @@
   "fx": {
     "base": "USD",
     "quote": "TWD",
-    "date": "2026-11-29",
-    "rate": 32.972,
+    "date": "2026-11-30",
+    "rate": 32.978,
     "source": "Frankfurter"
   },
   "errors": {}
