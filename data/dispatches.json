@@ -1,42 +1,42 @@
 {
   "schema_version": 1,
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T03:14:27.397229+00:00",
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T02:16:49.502088+00:00",
   "quotes": {
     "tw": {
-      "date": "2026-12-16",
-      "close": 36866.52,
-      "change": 764.46,
-      "change_pct": 2.1175,
+      "date": "2026-12-17",
+      "close": 38267.23,
+      "change": 1400.71,
+      "change_pct": 3.7994,
       "source": "TWSE"
     },
     "sp500": {
-      "date": "2026-12-16",
-      "close": 6974.0801,
-      "change": 80.6201,
-      "change_pct": 1.1695,
+      "date": "2026-12-17",
+      "close": 7196.6001,
+      "change": 222.52,
+      "change_pct": 3.1907,
       "source": "Yahoo Finance"
     },
     "nasdaq": {
-      "date": "2026-12-16",
-      "close": 23448.498,
-      "change": 342.0684,
-      "change_pct": 1.4804,
+      "date": "2026-12-17",
+      "close": 24420.1758,
+      "change": 971.6758,
+      "change_pct": 4.1439,
       "source": "Yahoo Finance"
     },
     "dow": {
-      "date": "2026-12-16",
-      "close": 47916.4219,
-      "change": 202.9102,
-      "change_pct": 0.4253,
+      "date": "2026-12-17",
+      "close": 48973.7891,
+      "change": 1057.3672,
+      "change_pct": 2.2067,
       "source": "Yahoo Finance"
     }
   },
   "fx": {
     "base": "USD",
     "quote": "TWD",
-    "date": "2026-12-17",
-    "rate": 33.103,
+    "date": "2026-12-18",
+    "rate": 33.098,
     "source": "Frankfurter"
   },
   "errors": {}
