@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T03:48:03.578315+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T03:27:50.119699+00:00",
   "quotes": {
     "tw": {
       "date": "2026-12-31",
@@ -19,9 +19,9 @@
     },
     "nasdaq": {
       "date": "2026-12-31",
-      "close": 24493.168,
-      "change": -236.6523,
-      "change_pct": -0.957,
+      "close": 24493.1699,
+      "change": -236.6504,
+      "change_pct": -0.9569,
       "source": "Yahoo Finance"
     },
     "dow": {
@@ -35,11 +35,9 @@
   "fx": {
     "base": "USD",
     "quote": "TWD",
-    "date": "2026-12-31",
-    "rate": 33.05,
+    "date": "2027-01-02",
+    "rate": 33.093,
     "source": "Frankfurter"
   },
-  "errors": {
-    "fx": "ValueError: invalid FX rate or date"
-  }
+  "errors": {}
 }
